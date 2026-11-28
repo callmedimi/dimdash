@@ -11,6 +11,7 @@ skills
 server.log
 data/*.bak
 data/*.tmp
+data/audit.ndjson
 data/metrics_history.json
 data/uploads/*
 !data/uploads/.gitkeep

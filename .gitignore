@@ -9,6 +9,7 @@ yarn-error.log*
 server.log
 data/*.bak
 data/*.tmp
+data/audit.ndjson
 data/history/snap_*.yaml
 data/metrics_history.json
 data/uploads/*
